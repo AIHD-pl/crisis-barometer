@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-11-30T10:43:36.377613Z",
+  "timestamp": "2026-11-30T23:47:09.703464Z",
   "barometer": {
-    "score": 24.2,
+    "score": 20.2,
     "level": "spokojnie",
     "level_label": "🟢 Spokojnie",
     "description": "Warunki finansowe wyglądają stabilnie. Brak silnych sygnałów ostrzegawczych.",
     "components": [
       {
         "name": "VIX / strach",
-        "score": 60,
+        "score": 40,
         "weight": 0.2
       },
       {
@@ -43,9 +43,9 @@
       }
     ],
     "reasons": [
-      "VIX 26.8 – wysoki stres",
-      "Krzywa +0.25 – płaska",
-      "HY spread 3.77% – lekko podwyższony",
+      "VIX 23.8 – podwyższony niepokój",
+      "Krzywa +0.19 – płaska",
+      "HY spread 3.68% – lekko podwyższony",
       "NFCI -0.44 – luźne warunki",
       "Brak alarmujących nagłówków",
       "Brak stresujących 8-K w próbce"
@@ -55,11 +55,10 @@
     "VIXCLS": {
       "id": "VIXCLS",
       "label": "VIX (strach na giełdzie)",
-      "value": 26.8,
-      "date": "2026-11-26",
-      "change_pct": -5.27,
+      "value": 23.81,
+      "date": "2026-11-27",
+      "change_pct": -11.16,
       "history": [
-        19.3,
         22.91,
         25.46,
         24.56,
@@ -68,17 +67,17 @@
         26.62,
         26.36,
         28.29,
-        26.8
+        26.8,
+        23.81
       ]
     },
     "T10Y2Y": {
       "id": "T10Y2Y",
       "label": "Krzywa 10y-2y (odwrócenie = ostrzeżenie)",
-      "value": 0.25,
-      "date": "2026-11-27",
-      "change_pct": 4.17,
+      "value": 0.19,
+      "date": "2026-11-30",
+      "change_pct": -24.0,
       "history": [
-        0.27,
         0.29,
         0.3,
         0.27,
@@ -87,17 +86,17 @@
         0.29,
         0.28,
         0.24,
-        0.25
+        0.25,
+        0.19
       ]
     },
     "T10Y3M": {
       "id": "T10Y3M",
       "label": "Krzywa 10y-3m",
-      "value": 0.59,
-      "date": "2026-11-27",
-      "change_pct": 15.69,
+      "value": 0.61,
+      "date": "2026-11-30",
+      "change_pct": 3.39,
       "history": [
-        0.83,
         0.78,
         0.77,
         0.73,
@@ -106,17 +105,17 @@
         0.55,
         0.55,
         0.51,
-        0.59
+        0.59,
+        0.61
       ]
     },
     "BAMLH0A0HYM2": {
       "id": "BAMLH0A0HYM2",
       "label": "Spready high-yield (kredyt śmieciowy)",
-      "value": 3.77,
-      "date": "2026-11-26",
-      "change_pct": 0.0,
+      "value": 3.68,
+      "date": "2026-11-27",
+      "change_pct": -2.39,
       "history": [
-        3.23,
         3.34,
         3.43,
         3.47,
@@ -125,14 +124,15 @@
         3.63,
         3.72,
         3.77,
-        3.77
+        3.77,
+        3.68
       ]
     },
     "DFF": {
       "id": "DFF",
       "label": "Stopa Fed Funds",
       "value": 3.88,
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "change_pct": 0.0,
       "history": [
         3.88,
@@ -150,20 +150,20 @@
     "DTWEXBGS": {
       "id": "DTWEXBGS",
       "label": "Indeks dolara (DXY proxy)",
-      "value": 123.5978,
-      "date": "2026-11-20",
-      "change_pct": 0.06,
+      "value": 123.9881,
+      "date": "2026-11-27",
+      "change_pct": -0.09,
       "history": [
-        121.8803,
-        121.6623,
-        122.1143,
-        122.5433,
         122.6503,
         122.8617,
         122.6097,
         123.1376,
         123.5253,
-        123.5978
+        123.5978,
+        124.0404,
+        123.9998,
+        124.1034,
+        123.9881
       ]
     },
     "NFCI": {
@@ -227,63 +227,63 @@
   "markets": {
     "^GSPC": {
       "label": "S&P 500",
-      "price": 7297.49,
-      "change_1d_pct": 1.6,
-      "change_5d_pct": 1.7
+      "price": 7344.73,
+      "change_1d_pct": 0.65,
+      "change_5d_pct": 6.29
     },
     "^DJI": {
       "label": "Dow Jones",
-      "price": 50774.94,
-      "change_1d_pct": 1.18,
-      "change_5d_pct": 3.42
+      "price": 50823.73,
+      "change_1d_pct": 0.1,
+      "change_5d_pct": 5.56
     },
     "^IXIC": {
       "label": "Nasdaq",
-      "price": 24129.5,
-      "change_1d_pct": 2.31,
-      "change_5d_pct": 1.05
+      "price": 24479.21,
+      "change_1d_pct": 1.45,
+      "change_5d_pct": 8.23
     },
     "^VIX": {
       "label": "VIX",
-      "price": 23.58,
-      "change_1d_pct": -0.97,
-      "change_5d_pct": -11.42
+      "price": 21.96,
+      "change_1d_pct": -7.77,
+      "change_5d_pct": -17.51
     },
     "HYG": {
       "label": "ETF high-yield",
-      "price": 76.61,
-      "change_1d_pct": 0.12,
-      "change_5d_pct": 0.1
+      "price": 76.62,
+      "change_1d_pct": 0.01,
+      "change_5d_pct": 0.38
     },
     "LQD": {
       "label": "ETF corporate IG",
-      "price": 104.0,
-      "change_1d_pct": -0.28,
-      "change_5d_pct": 0.89
+      "price": 103.97,
+      "change_1d_pct": -0.03,
+      "change_5d_pct": 0.27
     },
     "TLT": {
       "label": "ETF długich obligacji",
-      "price": 81.27,
-      "change_1d_pct": -1.18,
-      "change_5d_pct": 1.14
+      "price": 81.51,
+      "change_1d_pct": 0.3,
+      "change_5d_pct": 0.07
     },
     "GLD": {
       "label": "Złoto",
-      "price": 334.4,
-      "change_1d_pct": 2.12,
-      "change_5d_pct": -0.23
+      "price": 332.15,
+      "change_1d_pct": -0.67,
+      "change_5d_pct": 2.87
     },
     "UUP": {
       "label": "Dolar ETF",
-      "price": 29.72,
-      "change_1d_pct": 0.41,
-      "change_5d_pct": 0.3
+      "price": 29.83,
+      "change_1d_pct": 0.37,
+      "change_5d_pct": 0.71
     },
     "XLF": {
       "label": "Sektor finansowy",
-      "price": 57.16,
-      "change_1d_pct": 1.15,
-      "change_5d_pct": 2.84
+      "price": 56.87,
+      "change_1d_pct": -0.51,
+      "change_5d_pct": 4.21
     }
   },
   "news": {
