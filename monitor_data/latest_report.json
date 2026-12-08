@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-08T03:52:41.988076Z",
+  "timestamp": "2026-12-08T14:59:17.645847Z",
   "barometer": {
-    "score": 22.0,
+    "score": 20.2,
     "level": "spokojnie",
     "level_label": "🟢 Spokojnie",
     "description": "Warunki finansowe wyglądają stabilnie. Brak silnych sygnałów ostrzegawczych.",
@@ -28,7 +28,7 @@
       },
       {
         "name": "Rynki akcji / sektory",
-        "score": 8.0,
+        "score": 0,
         "weight": 0.15
       },
       {
@@ -38,39 +38,37 @@
       },
       {
         "name": "Sygnały SEC (8-K)",
-        "score": 8.0,
+        "score": 0,
         "weight": 0.07
       }
     ],
     "reasons": [
-      "VIX 21.7 – podwyższony niepokój",
+      "VIX 23.3 – podwyższony niepokój",
       "Krzywa +0.22 – płaska",
       "HY spread 3.55% – lekko podwyższony",
       "NFCI -0.41 – luźne warunki",
-      "S&P 500 -1.0% dziennie",
       "Brak alarmujących nagłówków",
-      "SEC 8-K ze słowami stresu: 1",
-      "8-K: 8-K - ALBEMARLE CORP (0000915913) (Filer)"
+      "Brak stresujących 8-K w próbce"
     ]
   },
   "fred": {
     "VIXCLS": {
       "id": "VIXCLS",
       "label": "VIX (strach na giełdzie)",
-      "value": 21.67,
-      "date": "2026-12-04",
-      "change_pct": 17.39,
+      "value": 23.26,
+      "date": "2026-12-07",
+      "change_pct": 7.34,
       "history": [
-        26.62,
         26.36,
         28.29,
         26.8,
-        23.81,
-        21.96,
-        19.26,
-        18.38,
+        23.76,
+        21.85,
+        19.08,
+        18.21,
         18.46,
-        21.67
+        21.67,
+        23.26
       ]
     },
     "T10Y2Y": {
@@ -229,63 +227,63 @@
   "markets": {
     "^GSPC": {
       "label": "S&P 500",
-      "price": 7222.54,
-      "change_1d_pct": -1.02,
-      "change_5d_pct": -1.66
+      "price": 7241.38,
+      "change_1d_pct": 0.26,
+      "change_5d_pct": -2.2
     },
     "^DJI": {
       "label": "Dow Jones",
-      "price": 50420.61,
-      "change_1d_pct": -0.67,
-      "change_5d_pct": -0.79
+      "price": 50525.89,
+      "change_1d_pct": 0.21,
+      "change_5d_pct": -0.8
     },
     "^IXIC": {
       "label": "Nasdaq",
-      "price": 23826.04,
-      "change_1d_pct": -1.49,
-      "change_5d_pct": -2.67
+      "price": 23932.72,
+      "change_1d_pct": 0.45,
+      "change_5d_pct": -3.5
     },
     "^VIX": {
       "label": "VIX",
-      "price": 23.26,
-      "change_1d_pct": 7.34,
-      "change_5d_pct": 5.92
+      "price": 22.18,
+      "change_1d_pct": -4.64,
+      "change_5d_pct": 15.16
     },
     "HYG": {
       "label": "ETF high-yield",
-      "price": 76.16,
-      "change_1d_pct": -0.25,
-      "change_5d_pct": -0.6
+      "price": 76.21,
+      "change_1d_pct": 0.06,
+      "change_5d_pct": -0.05
     },
     "LQD": {
       "label": "ETF corporate IG",
-      "price": 103.21,
-      "change_1d_pct": -0.03,
-      "change_5d_pct": -0.73
+      "price": 103.47,
+      "change_1d_pct": 0.25,
+      "change_5d_pct": 0.6
     },
     "TLT": {
       "label": "ETF długich obligacji",
-      "price": 80.63,
-      "change_1d_pct": 0.15,
-      "change_5d_pct": -1.08
+      "price": 80.9,
+      "change_1d_pct": 0.34,
+      "change_5d_pct": 1.28
     },
     "GLD": {
       "label": "Złoto",
-      "price": 346.38,
-      "change_1d_pct": -0.15,
-      "change_5d_pct": 4.28
+      "price": 346.85,
+      "change_1d_pct": 0.14,
+      "change_5d_pct": 4.91
     },
     "UUP": {
       "label": "Dolar ETF",
-      "price": 29.93,
-      "change_1d_pct": -0.27,
-      "change_5d_pct": 0.34
+      "price": 29.97,
+      "change_1d_pct": 0.14,
+      "change_5d_pct": 0.21
     },
     "XLF": {
       "label": "Sektor finansowy",
       "price": 56.25,
-      "change_1d_pct": -0.35,
-      "change_5d_pct": -1.09
+      "change_1d_pct": 0.0,
+      "change_5d_pct": -1.04
     }
   },
   "news": {
@@ -294,15 +292,8 @@
     "hit_count": 0
   },
   "sec": {
-    "hits": [
-      {
-        "title": "8-K - ALBEMARLE CORP (0000915913) (Filer)",
-        "keywords": [
-          "impairment"
-        ]
-      }
-    ],
-    "hit_count": 1
+    "hits": [],
+    "hit_count": 0
   },
   "meta": {
     "fred_key_present": true,
