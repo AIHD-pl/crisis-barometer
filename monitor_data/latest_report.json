@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-07T14:22:24.140214Z",
+  "timestamp": "2026-12-08T03:52:41.988076Z",
   "barometer": {
-    "score": 13.8,
+    "score": 22.0,
     "level": "spokojnie",
     "level_label": "🟢 Spokojnie",
     "description": "Warunki finansowe wyglądają stabilnie. Brak silnych sygnałów ostrzegawczych.",
     "components": [
       {
         "name": "VIX / strach",
-        "score": 20,
+        "score": 40,
         "weight": 0.2
       },
       {
@@ -18,7 +18,7 @@
       },
       {
         "name": "Spready kredytowe HY",
-        "score": 15,
+        "score": 35,
         "weight": 0.18
       },
       {
@@ -38,29 +38,29 @@
       },
       {
         "name": "Sygnały SEC (8-K)",
-        "score": 0,
+        "score": 8.0,
         "weight": 0.07
       }
     ],
     "reasons": [
-      "VIX 18.5 – normalnie",
+      "VIX 21.7 – podwyższony niepokój",
       "Krzywa +0.22 – płaska",
-      "HY spread 3.48% – spokojny kredyt",
+      "HY spread 3.55% – lekko podwyższony",
       "NFCI -0.41 – luźne warunki",
-      "S&P 500 -1.5% dziennie",
+      "S&P 500 -1.0% dziennie",
       "Brak alarmujących nagłówków",
-      "Brak stresujących 8-K w próbce"
+      "SEC 8-K ze słowami stresu: 1",
+      "8-K: 8-K - ALBEMARLE CORP (0000915913) (Filer)"
     ]
   },
   "fred": {
     "VIXCLS": {
       "id": "VIXCLS",
       "label": "VIX (strach na giełdzie)",
-      "value": 18.46,
-      "date": "2026-12-03",
-      "change_pct": 0.44,
+      "value": 21.67,
+      "date": "2026-12-04",
+      "change_pct": 17.39,
       "history": [
-        35.89,
         26.62,
         26.36,
         28.29,
@@ -69,17 +69,17 @@
         21.96,
         19.26,
         18.38,
-        18.46
+        18.46,
+        21.67
       ]
     },
     "T10Y2Y": {
       "id": "T10Y2Y",
       "label": "Krzywa 10y-2y (odwrócenie = ostrzeżenie)",
       "value": 0.22,
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "change_pct": 0.0,
       "history": [
-        0.29,
         0.29,
         0.28,
         0.24,
@@ -88,17 +88,17 @@
         0.22,
         0.21,
         0.22,
+        0.22,
         0.22
       ]
     },
     "T10Y3M": {
       "id": "T10Y3M",
       "label": "Krzywa 10y-3m",
-      "value": 0.67,
-      "date": "2026-12-04",
-      "change_pct": -9.46,
+      "value": 0.64,
+      "date": "2026-12-07",
+      "change_pct": -4.48,
       "history": [
-        0.6,
         0.55,
         0.55,
         0.51,
@@ -107,17 +107,17 @@
         0.74,
         0.74,
         0.74,
-        0.67
+        0.67,
+        0.64
       ]
     },
     "BAMLH0A0HYM2": {
       "id": "BAMLH0A0HYM2",
       "label": "Spready high-yield (kredyt śmieciowy)",
-      "value": 3.48,
-      "date": "2026-12-03",
-      "change_pct": 0.0,
+      "value": 3.55,
+      "date": "2026-12-04",
+      "change_pct": 2.01,
       "history": [
-        3.76,
         3.63,
         3.72,
         3.77,
@@ -126,14 +126,15 @@
         3.6,
         3.51,
         3.48,
-        3.48
+        3.48,
+        3.55
       ]
     },
     "DFF": {
       "id": "DFF",
       "label": "Stopa Fed Funds",
       "value": 3.89,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "change_pct": 0.0,
       "history": [
         3.88,
@@ -141,7 +142,7 @@
         3.88,
         3.88,
         3.88,
-        3.88,
+        3.89,
         3.89,
         3.89,
         3.89,
@@ -151,20 +152,20 @@
     "DTWEXBGS": {
       "id": "DTWEXBGS",
       "label": "Indeks dolara (DXY proxy)",
-      "value": 123.9881,
-      "date": "2026-11-27",
-      "change_pct": -0.09,
+      "value": 124.5892,
+      "date": "2026-12-04",
+      "change_pct": -0.02,
       "history": [
-        122.6503,
-        122.8617,
-        122.6097,
-        123.1376,
-        123.5253,
         123.5978,
         124.0404,
         123.9998,
         124.1034,
-        123.9881
+        123.9881,
+        124.3334,
+        124.3031,
+        124.4114,
+        124.6154,
+        124.5892
       ]
     },
     "NFCI": {
@@ -228,63 +229,63 @@
   "markets": {
     "^GSPC": {
       "label": "S&P 500",
-      "price": 7297.07,
-      "change_1d_pct": -1.47,
-      "change_5d_pct": -0.01
+      "price": 7222.54,
+      "change_1d_pct": -1.02,
+      "change_5d_pct": -1.66
     },
     "^DJI": {
       "label": "Dow Jones",
-      "price": 50760.79,
-      "change_1d_pct": -0.77,
-      "change_5d_pct": -0.03
+      "price": 50420.61,
+      "change_1d_pct": -0.67,
+      "change_5d_pct": -0.79
     },
     "^IXIC": {
       "label": "Nasdaq",
-      "price": 24186.78,
-      "change_1d_pct": -2.37,
-      "change_5d_pct": 0.24
+      "price": 23826.04,
+      "change_1d_pct": -1.49,
+      "change_5d_pct": -2.67
     },
     "^VIX": {
       "label": "VIX",
-      "price": 22.73,
-      "change_1d_pct": 4.89,
-      "change_5d_pct": 3.51
+      "price": 23.26,
+      "change_1d_pct": 7.34,
+      "change_5d_pct": 5.92
     },
     "HYG": {
       "label": "ETF high-yield",
-      "price": 76.35,
-      "change_1d_pct": 0.03,
-      "change_5d_pct": -0.34
+      "price": 76.16,
+      "change_1d_pct": -0.25,
+      "change_5d_pct": -0.6
     },
     "LQD": {
       "label": "ETF corporate IG",
-      "price": 103.24,
-      "change_1d_pct": 0.26,
+      "price": 103.21,
+      "change_1d_pct": -0.03,
       "change_5d_pct": -0.73
     },
     "TLT": {
       "label": "ETF długich obligacji",
-      "price": 80.51,
-      "change_1d_pct": 0.8,
-      "change_5d_pct": -0.94
+      "price": 80.63,
+      "change_1d_pct": 0.15,
+      "change_5d_pct": -1.08
     },
     "GLD": {
       "label": "Złoto",
-      "price": 346.91,
-      "change_1d_pct": 1.19,
-      "change_5d_pct": 3.74
+      "price": 346.38,
+      "change_1d_pct": -0.15,
+      "change_5d_pct": 4.28
     },
     "UUP": {
       "label": "Dolar ETF",
-      "price": 30.01,
-      "change_1d_pct": -0.1,
-      "change_5d_pct": 0.98
+      "price": 29.93,
+      "change_1d_pct": -0.27,
+      "change_5d_pct": 0.34
     },
     "XLF": {
       "label": "Sektor finansowy",
-      "price": 56.45,
-      "change_1d_pct": -0.27,
-      "change_5d_pct": -1.24
+      "price": 56.25,
+      "change_1d_pct": -0.35,
+      "change_5d_pct": -1.09
     }
   },
   "news": {
@@ -293,8 +294,15 @@
     "hit_count": 0
   },
   "sec": {
-    "hits": [],
-    "hit_count": 0
+    "hits": [
+      {
+        "title": "8-K - ALBEMARLE CORP (0000915913) (Filer)",
+        "keywords": [
+          "impairment"
+        ]
+      }
+    ],
+    "hit_count": 1
   },
   "meta": {
     "fred_key_present": true,
