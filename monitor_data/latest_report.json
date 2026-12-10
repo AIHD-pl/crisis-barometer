@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-10T04:45:36.166617Z",
+  "timestamp": "2026-12-10T20:24:00.791748Z",
   "barometer": {
-    "score": 20.2,
-    "level": "spokojnie",
-    "level_label": "🟢 Spokojnie",
-    "description": "Warunki finansowe wyglądają stabilnie. Brak silnych sygnałów ostrzegawczych.",
+    "score": 25.1,
+    "level": "uwaga",
+    "level_label": "🟡 Podwyższona uwaga",
+    "description": "Widać pierwsze oznaki napięcia. Warto obserwować kolejne odczyty.",
     "components": [
       {
         "name": "VIX / strach",
@@ -28,12 +28,12 @@
       },
       {
         "name": "Rynki akcji / sektory",
-        "score": 0,
+        "score": 25.0,
         "weight": 0.15
       },
       {
         "name": "Newsy / nagłówki",
-        "score": 0,
+        "score": 15.0,
         "weight": 0.08
       },
       {
@@ -43,11 +43,14 @@
       }
     ],
     "reasons": [
-      "VIX 21.8 – podwyższony niepokój",
+      "VIX 20.7 – podwyższony niepokój",
       "Krzywa +0.14 – płaska",
-      "HY spread 3.60% – lekko podwyższony",
+      "HY spread 3.65% – lekko podwyższony",
       "NFCI -0.42 – luźne warunki",
-      "Brak alarmujących nagłówków",
+      "S&P 500 spadł o -2.8% dziennie",
+      "S&P 500 -4.7% w 5 dni",
+      "Trafienia w newsach o stresie: 1",
+      "News: Fed rate hikes are flattening the yield curve again. Could a recession warning b",
       "Brak stresujących 8-K w próbce"
     ]
   },
@@ -55,11 +58,10 @@
     "VIXCLS": {
       "id": "VIXCLS",
       "label": "VIX (strach na giełdzie)",
-      "value": 21.83,
-      "date": "2026-12-08",
-      "change_pct": -6.15,
+      "value": 20.73,
+      "date": "2026-12-09",
+      "change_pct": -5.04,
       "history": [
-        28.29,
         26.8,
         23.76,
         21.85,
@@ -68,7 +70,8 @@
         18.46,
         21.67,
         23.26,
-        21.83
+        21.83,
+        20.73
       ]
     },
     "T10Y2Y": {
@@ -112,11 +115,10 @@
     "BAMLH0A0HYM2": {
       "id": "BAMLH0A0HYM2",
       "label": "Spready high-yield (kredyt śmieciowy)",
-      "value": 3.6,
-      "date": "2026-12-08",
-      "change_pct": -0.83,
+      "value": 3.65,
+      "date": "2026-12-09",
+      "change_pct": 1.39,
       "history": [
-        3.77,
         3.77,
         3.68,
         3.6,
@@ -125,7 +127,8 @@
         3.48,
         3.55,
         3.63,
-        3.6
+        3.6,
+        3.65
       ]
     },
     "DFF": {
@@ -227,69 +230,75 @@
   "markets": {
     "^GSPC": {
       "label": "S&P 500",
-      "price": 7258.07,
-      "change_1d_pct": 0.01,
-      "change_5d_pct": -1.93
+      "price": 7057.06,
+      "change_1d_pct": -2.77,
+      "change_5d_pct": -4.71
     },
     "^DJI": {
       "label": "Dow Jones",
-      "price": 50735.17,
-      "change_1d_pct": -0.01,
-      "change_5d_pct": -1.02
+      "price": 49236.54,
+      "change_1d_pct": -2.95,
+      "change_5d_pct": -3.75
     },
     "^IXIC": {
       "label": "Nasdaq",
-      "price": 24063.38,
-      "change_1d_pct": 0.16,
-      "change_5d_pct": -2.53
+      "price": 23365.92,
+      "change_1d_pct": -2.9,
+      "change_5d_pct": -5.68
     },
     "^VIX": {
       "label": "VIX",
-      "price": 20.73,
-      "change_1d_pct": -5.04,
-      "change_5d_pct": 12.79
+      "price": 25.76,
+      "change_1d_pct": 24.26,
+      "change_5d_pct": 39.54
     },
     "HYG": {
       "label": "ETF high-yield",
-      "price": 76.34,
-      "change_1d_pct": 0.17,
-      "change_5d_pct": 0.01
+      "price": 76.03,
+      "change_1d_pct": -0.41,
+      "change_5d_pct": -0.39
     },
     "LQD": {
       "label": "ETF corporate IG",
-      "price": 103.66,
-      "change_1d_pct": 0.42,
-      "change_5d_pct": 0.73
+      "price": 103.7,
+      "change_1d_pct": 0.04,
+      "change_5d_pct": 0.71
     },
     "TLT": {
       "label": "ETF długich obligacji",
-      "price": 81.07,
-      "change_1d_pct": 0.86,
-      "change_5d_pct": 1.59
+      "price": 81.39,
+      "change_1d_pct": 0.4,
+      "change_5d_pct": 1.91
     },
     "GLD": {
       "label": "Złoto",
-      "price": 352.71,
-      "change_1d_pct": 2.35,
-      "change_5d_pct": 5.16
+      "price": 338.66,
+      "change_1d_pct": -3.98,
+      "change_5d_pct": -1.21
     },
     "UUP": {
       "label": "Dolar ETF",
-      "price": 29.92,
-      "change_1d_pct": -0.1,
-      "change_5d_pct": -0.13
+      "price": 30.24,
+      "change_1d_pct": 1.05,
+      "change_5d_pct": 0.65
     },
     "XLF": {
       "label": "Sektor finansowy",
-      "price": 56.2,
-      "change_1d_pct": -0.3,
-      "change_5d_pct": -1.77
+      "price": 54.74,
+      "change_1d_pct": -2.59,
+      "change_5d_pct": -3.28
     }
   },
   "news": {
-    "hits": [],
+    "hits": [
+      {
+        "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+        "keyword": "recession",
+        "source": "https://feeds.marketwatch.com/marketwatch/topstories/"
+      }
+    ],
     "scanned_titles": 25,
-    "hit_count": 0
+    "hit_count": 1
   },
   "sec": {
     "hits": [],
