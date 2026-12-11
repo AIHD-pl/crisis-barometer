@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T20:24:00.791748Z",
+  "timestamp": "2026-12-11T10:41:54.311834Z",
   "barometer": {
     "score": 25.1,
     "level": "uwaga",
@@ -44,13 +44,13 @@
     ],
     "reasons": [
       "VIX 20.7 – podwyższony niepokój",
-      "Krzywa +0.14 – płaska",
+      "Krzywa +0.15 – płaska",
       "HY spread 3.65% – lekko podwyższony",
       "NFCI -0.42 – luźne warunki",
-      "S&P 500 spadł o -2.8% dziennie",
-      "S&P 500 -4.7% w 5 dni",
+      "S&P 500 spadł o -2.9% dziennie",
+      "S&P 500 -4.8% w 5 dni",
       "Trafienia w newsach o stresie: 1",
-      "News: Fed rate hikes are flattening the yield curve again. Could a recession warning b",
+      "News: Investors hiding out in Walmart, Apple and Costco could be walking into a recess",
       "Brak stresujących 8-K w próbce"
     ]
   },
@@ -77,11 +77,10 @@
     "T10Y2Y": {
       "id": "T10Y2Y",
       "label": "Krzywa 10y-2y (odwrócenie = ostrzeżenie)",
-      "value": 0.14,
-      "date": "2026-12-09",
-      "change_pct": -22.22,
+      "value": 0.15,
+      "date": "2026-12-10",
+      "change_pct": 7.14,
       "history": [
-        0.24,
         0.25,
         0.19,
         0.22,
@@ -90,17 +89,17 @@
         0.22,
         0.22,
         0.18,
-        0.14
+        0.14,
+        0.15
       ]
     },
     "T10Y3M": {
       "id": "T10Y3M",
       "label": "Krzywa 10y-3m",
-      "value": 0.54,
-      "date": "2026-12-09",
-      "change_pct": -15.62,
+      "value": 0.57,
+      "date": "2026-12-10",
+      "change_pct": 5.56,
       "history": [
-        0.51,
         0.59,
         0.61,
         0.74,
@@ -109,7 +108,8 @@
         0.67,
         0.64,
         0.64,
-        0.54
+        0.54,
+        0.57
       ]
     },
     "BAMLH0A0HYM2": {
@@ -135,10 +135,10 @@
       "id": "DFF",
       "label": "Stopa Fed Funds",
       "value": 3.89,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "change_pct": 0.0,
       "history": [
-        3.88,
+        3.89,
         3.89,
         3.89,
         3.89,
@@ -210,11 +210,10 @@
     "WALCL": {
       "id": "WALCL",
       "label": "Bilans Fed (płynność)",
-      "value": 6737773.0,
-      "date": "2026-12-02",
-      "change_pct": 0.09,
+      "value": 6743107.0,
+      "date": "2026-12-09",
+      "change_pct": 0.08,
       "history": [
-        6743031.0,
         6747560.0,
         6755639.0,
         6753604.0,
@@ -223,76 +222,77 @@
         6758867.0,
         6741452.0,
         6732044.0,
-        6737773.0
+        6737773.0,
+        6743107.0
       ]
     }
   },
   "markets": {
     "^GSPC": {
       "label": "S&P 500",
-      "price": 7057.06,
-      "change_1d_pct": -2.77,
-      "change_5d_pct": -4.71
+      "price": 7046.57,
+      "change_1d_pct": -2.91,
+      "change_5d_pct": -4.85
     },
     "^DJI": {
       "label": "Dow Jones",
-      "price": 49236.54,
-      "change_1d_pct": -2.95,
-      "change_5d_pct": -3.75
+      "price": 49148.59,
+      "change_1d_pct": -3.13,
+      "change_5d_pct": -3.93
     },
     "^IXIC": {
       "label": "Nasdaq",
-      "price": 23365.92,
-      "change_1d_pct": -2.9,
-      "change_5d_pct": -5.68
+      "price": 23334.34,
+      "change_1d_pct": -3.03,
+      "change_5d_pct": -5.81
     },
     "^VIX": {
       "label": "VIX",
-      "price": 25.76,
-      "change_1d_pct": 24.26,
-      "change_5d_pct": 39.54
+      "price": 25.86,
+      "change_1d_pct": -1.41,
+      "change_5d_pct": 19.34
     },
     "HYG": {
       "label": "ETF high-yield",
-      "price": 76.03,
-      "change_1d_pct": -0.41,
-      "change_5d_pct": -0.39
+      "price": 75.95,
+      "change_1d_pct": -0.51,
+      "change_5d_pct": -0.5
     },
     "LQD": {
       "label": "ETF corporate IG",
-      "price": 103.7,
-      "change_1d_pct": 0.04,
-      "change_5d_pct": 0.71
+      "price": 103.75,
+      "change_1d_pct": 0.09,
+      "change_5d_pct": 0.76
     },
     "TLT": {
       "label": "ETF długich obligacji",
-      "price": 81.39,
-      "change_1d_pct": 0.4,
-      "change_5d_pct": 1.91
+      "price": 81.55,
+      "change_1d_pct": 0.59,
+      "change_5d_pct": 2.1
     },
     "GLD": {
       "label": "Złoto",
-      "price": 338.66,
-      "change_1d_pct": -3.98,
-      "change_5d_pct": -1.21
+      "price": 338.14,
+      "change_1d_pct": -4.13,
+      "change_5d_pct": -1.37
     },
     "UUP": {
       "label": "Dolar ETF",
-      "price": 30.24,
-      "change_1d_pct": 1.05,
-      "change_5d_pct": 0.65
+      "price": 30.27,
+      "change_1d_pct": 1.17,
+      "change_5d_pct": 0.77
     },
     "XLF": {
       "label": "Sektor finansowy",
-      "price": 54.74,
-      "change_1d_pct": -2.59,
-      "change_5d_pct": -3.28
+      "price": 54.67,
+      "change_1d_pct": -2.72,
+      "change_5d_pct": -3.41
     }
   },
   "news": {
     "hits": [
       {
-        "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+        "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
         "keyword": "recession",
         "source": "https://feeds.marketwatch.com/marketwatch/topstories/"
       }
