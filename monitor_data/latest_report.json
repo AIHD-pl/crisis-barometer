@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-17T03:43:02.478740Z",
+  "timestamp": "2026-12-17T10:39:42.215333Z",
   "barometer": {
-    "score": 27.5,
+    "score": 28.7,
     "level": "uwaga",
     "level_label": "🟡 Podwyższona uwaga",
     "description": "Widać pierwsze oznaki napięcia. Warto obserwować kolejne odczyty.",
@@ -33,7 +33,7 @@
       },
       {
         "name": "Newsy / nagłówki",
-        "score": 0,
+        "score": 15.0,
         "weight": 0.08
       },
       {
@@ -49,7 +49,8 @@
       "NFCI -0.43 – luźne warunki",
       "S&P 500 -3.9% w 5 dni",
       "Sektor finansowy słaby (-5.4% / 5d)",
-      "Brak alarmujących nagłówków",
+      "Trafienia w newsach o stresie: 1",
+      "News: The stock market is pricing in almost double the recession risk that Wall Street",
       "Brak stresujących 8-K w próbce"
     ]
   },
@@ -247,9 +248,9 @@
     },
     "^VIX": {
       "label": "VIX",
-      "price": 23.77,
-      "change_1d_pct": -6.42,
-      "change_5d_pct": 14.66
+      "price": 21.89,
+      "change_1d_pct": -7.91,
+      "change_5d_pct": -16.55
     },
     "HYG": {
       "label": "ETF high-yield",
@@ -289,9 +290,15 @@
     }
   },
   "news": {
-    "hits": [],
+    "hits": [
+      {
+        "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+        "keyword": "recession",
+        "source": "https://feeds.marketwatch.com/marketwatch/topstories/"
+      }
+    ],
     "scanned_titles": 25,
-    "hit_count": 0
+    "hit_count": 1
   },
   "sec": {
     "hits": [],
