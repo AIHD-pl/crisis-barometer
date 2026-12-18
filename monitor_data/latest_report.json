@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T17:55:34.278907Z",
+  "timestamp": "2026-12-18T21:23:04.175228Z",
   "barometer": {
     "score": 20.2,
     "level": "spokojnie",
@@ -132,12 +132,12 @@
       "id": "DFF",
       "label": "Stopa Fed Funds",
       "value": 4.14,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "change_pct": 0.0,
       "history": [
         3.89,
         3.89,
-        3.89,
+        4.14,
         4.14,
         4.14,
         4.14,
@@ -227,68 +227,68 @@
   "markets": {
     "^GSPC": {
       "label": "S&P 500",
-      "price": 7284.97,
-      "change_1d_pct": 1.23,
-      "change_5d_pct": 3.1
+      "price": 7301.33,
+      "change_1d_pct": 1.46,
+      "change_5d_pct": 3.33
     },
     "^DJI": {
       "label": "Dow Jones",
-      "price": 49625.74,
-      "change_1d_pct": 1.33,
-      "change_5d_pct": 1.29
+      "price": 49574.63,
+      "change_1d_pct": 1.23,
+      "change_5d_pct": 1.19
     },
     "^IXIC": {
       "label": "Nasdaq",
-      "price": 24726.23,
-      "change_1d_pct": 1.25,
-      "change_5d_pct": 4.83
+      "price": 24888.18,
+      "change_1d_pct": 1.92,
+      "change_5d_pct": 5.51
     },
     "^VIX": {
       "label": "VIX",
-      "price": 17.98,
-      "change_1d_pct": -11.78,
-      "change_5d_pct": -22.67
+      "price": 17.23,
+      "change_1d_pct": -15.46,
+      "change_5d_pct": -25.89
     },
     "HYG": {
       "label": "ETF high-yield",
-      "price": 76.0,
-      "change_1d_pct": -0.33,
-      "change_5d_pct": -0.15
+      "price": 76.04,
+      "change_1d_pct": -0.29,
+      "change_5d_pct": -0.11
     },
     "LQD": {
       "label": "ETF corporate IG",
-      "price": 103.22,
-      "change_1d_pct": -0.22,
-      "change_5d_pct": -0.54
+      "price": 103.2,
+      "change_1d_pct": -0.24,
+      "change_5d_pct": -0.57
     },
     "TLT": {
       "label": "ETF długich obligacji",
-      "price": 80.35,
-      "change_1d_pct": -0.29,
-      "change_5d_pct": -1.75
+      "price": 80.34,
+      "change_1d_pct": -0.3,
+      "change_5d_pct": -1.76
     },
     "GLD": {
       "label": "Złoto",
-      "price": 334.53,
-      "change_1d_pct": -1.37,
-      "change_5d_pct": -1.84
+      "price": 334.08,
+      "change_1d_pct": -1.51,
+      "change_5d_pct": -1.97
     },
     "UUP": {
       "label": "Dolar ETF",
-      "price": 30.43,
-      "change_1d_pct": 0.29,
-      "change_5d_pct": 0.85
+      "price": 30.49,
+      "change_1d_pct": 0.49,
+      "change_5d_pct": 1.06
     },
     "XLF": {
       "label": "Sektor finansowy",
-      "price": 55.03,
-      "change_1d_pct": 1.43,
-      "change_5d_pct": 1.32
+      "price": 54.92,
+      "change_1d_pct": 1.24,
+      "change_5d_pct": 1.12
     }
   },
   "news": {
     "hits": [],
-    "scanned_titles": 25,
+    "scanned_titles": 11,
     "hit_count": 0
   },
   "sec": {
