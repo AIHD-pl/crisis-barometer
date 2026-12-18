@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T05:59:55.242739Z",
+  "timestamp": "2026-12-18T12:01:50.912134Z",
   "barometer": {
     "score": 20.2,
     "level": "spokojnie",
@@ -245,9 +245,9 @@
     },
     "^VIX": {
       "label": "VIX",
-      "price": 20.38,
-      "change_1d_pct": -14.26,
-      "change_5d_pct": -22.3
+      "price": 20.83,
+      "change_1d_pct": 2.21,
+      "change_5d_pct": -10.41
     },
     "HYG": {
       "label": "ETF high-yield",
