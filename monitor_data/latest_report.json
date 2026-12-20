@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-20T13:53:07.520000Z",
+  "timestamp": "2026-12-20T18:01:12.713014Z",
   "barometer": {
-    "score": 20.2,
+    "score": 16.2,
     "level": "spokojnie",
     "level_label": "🟢 Spokojnie",
     "description": "Warunki finansowe wyglądają stabilnie. Brak silnych sygnałów ostrzegawczych.",
     "components": [
       {
         "name": "VIX / strach",
-        "score": 40,
+        "score": 20,
         "weight": 0.2
       },
       {
@@ -43,7 +43,7 @@
       }
     ],
     "reasons": [
-      "VIX 20.4 – podwyższony niepokój",
+      "VIX 17.4 – normalnie",
       "Krzywa +0.17 – płaska",
       "HY spread 3.71% – lekko podwyższony",
       "NFCI -0.43 – luźne warunki",
@@ -55,21 +55,9 @@
     "VIXCLS": {
       "id": "VIXCLS",
       "label": "VIX (strach na giełdzie)",
-      "value": 20.38,
-      "date": "2026-12-17",
-      "change_pct": -14.26,
-      "history": [
-        21.67,
-        23.26,
-        21.83,
-        20.73,
-        26.23,
-        23.25,
-        24.61,
-        25.4,
-        23.77,
-        20.38
-      ]
+      "value": null,
+      "date": null,
+      "change_pct": null
     },
     "T10Y2Y": {
       "id": "T10Y2Y",
