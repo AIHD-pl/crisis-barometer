@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T23:20:00.501215Z",
+  "timestamp": "2026-12-22T04:38:34.354253Z",
   "barometer": {
     "score": 16.2,
     "level": "spokojnie",
@@ -282,8 +282,8 @@
     "XLF": {
       "label": "Sektor finansowy",
       "price": 54.95,
-      "change_1d_pct": 0.07,
-      "change_5d_pct": 2.4
+      "change_1d_pct": 0.46,
+      "change_5d_pct": 2.8
     }
   },
   "news": {
