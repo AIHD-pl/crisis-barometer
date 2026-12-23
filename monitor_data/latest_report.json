@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-23T04:59:17.277712Z",
+  "timestamp": "2026-12-23T11:59:17.803767Z",
   "barometer": {
-    "score": 16.2,
+    "score": 16.8,
     "level": "spokojnie",
     "level_label": "🟢 Spokojnie",
     "description": "Warunki finansowe wyglądają stabilnie. Brak silnych sygnałów ostrzegawczych.",
@@ -38,7 +38,7 @@
       },
       {
         "name": "Sygnały SEC (8-K)",
-        "score": 0,
+        "score": 8.0,
         "weight": 0.07
       }
     ],
@@ -48,7 +48,8 @@
       "HY spread 3.57% – lekko podwyższony",
       "NFCI -0.43 – luźne warunki",
       "Brak alarmujących nagłówków",
-      "Brak stresujących 8-K w próbce"
+      "SEC 8-K ze słowami stresu: 1",
+      "8-K: 8-K - AMAZE HOLDINGS, INC. (0001880343) (Filer)"
     ]
   },
   "fred": {
@@ -227,27 +228,27 @@
   "markets": {
     "^GSPC": {
       "label": "S&P 500",
-      "price": 7318.07,
-      "change_1d_pct": -0.42,
-      "change_5d_pct": 6.16
+      "price": NaN,
+      "change_1d_pct": NaN,
+      "change_5d_pct": NaN
     },
     "^DJI": {
       "label": "Dow Jones",
-      "price": 49799.83,
-      "change_1d_pct": 0.45,
-      "change_5d_pct": 2.68
+      "price": NaN,
+      "change_1d_pct": NaN,
+      "change_5d_pct": NaN
     },
     "^IXIC": {
       "label": "Nasdaq",
-      "price": 24745.98,
-      "change_1d_pct": -1.08,
-      "change_5d_pct": 7.1
+      "price": NaN,
+      "change_1d_pct": NaN,
+      "change_5d_pct": NaN
     },
     "^VIX": {
       "label": "VIX",
-      "price": 17.35,
-      "change_1d_pct": 2.06,
-      "change_5d_pct": -31.69
+      "price": 17.24,
+      "change_1d_pct": 1.41,
+      "change_5d_pct": -32.13
     },
     "HYG": {
       "label": "ETF high-yield",
@@ -292,8 +293,15 @@
     "hit_count": 0
   },
   "sec": {
-    "hits": [],
-    "hit_count": 0
+    "hits": [
+      {
+        "title": "8-K - AMAZE HOLDINGS, INC. (0001880343) (Filer)",
+        "keywords": [
+          "bankruptcy"
+        ]
+      }
+    ],
+    "hit_count": 1
   },
   "meta": {
     "fred_key_present": true,
