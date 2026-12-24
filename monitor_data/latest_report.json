@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T17:59:36.326012Z",
+  "timestamp": "2026-12-24T22:30:47.956937Z",
   "barometer": {
     "score": 16.2,
     "level": "spokojnie",
@@ -44,7 +44,7 @@
     ],
     "reasons": [
       "VIX 15.7 – normalnie",
-      "Krzywa +0.17 – płaska",
+      "Krzywa +0.19 – płaska",
       "HY spread 3.55% – lekko podwyższony",
       "NFCI -0.44 – luźne warunki",
       "Brak alarmujących nagłówków",
@@ -74,11 +74,10 @@
     "T10Y2Y": {
       "id": "T10Y2Y",
       "label": "Krzywa 10y-2y (odwrócenie = ostrzeżenie)",
-      "value": 0.17,
-      "date": "2026-12-23",
-      "change_pct": 0.0,
+      "value": 0.19,
+      "date": "2026-12-24",
+      "change_pct": 11.76,
       "history": [
-        0.15,
         0.14,
         0.14,
         0.17,
@@ -87,27 +86,16 @@
         0.17,
         0.16,
         0.17,
-        0.17
+        0.17,
+        0.19
       ]
     },
     "T10Y3M": {
       "id": "T10Y3M",
       "label": "Krzywa 10y-3m",
-      "value": 0.57,
-      "date": "2026-12-23",
-      "change_pct": 0.0,
-      "history": [
-        0.57,
-        0.51,
-        0.47,
-        0.45,
-        0.51,
-        0.59,
-        0.56,
-        0.57,
-        0.57,
-        0.57
-      ]
+      "value": null,
+      "date": null,
+      "change_pct": null
     },
     "BAMLH0A0HYM2": {
       "id": "BAMLH0A0HYM2",
@@ -227,27 +215,27 @@
   "markets": {
     "^GSPC": {
       "label": "S&P 500",
-      "price": 7427.69,
-      "change_1d_pct": 0.67,
-      "change_5d_pct": 3.21
+      "price": 7430.93,
+      "change_1d_pct": 0.71,
+      "change_5d_pct": 3.26
     },
     "^DJI": {
       "label": "Dow Jones",
-      "price": 50512.13,
-      "change_1d_pct": 0.81,
-      "change_5d_pct": 3.14
+      "price": 50539.15,
+      "change_1d_pct": 0.86,
+      "change_5d_pct": 3.2
     },
     "^IXIC": {
       "label": "Nasdaq",
-      "price": 25176.72,
-      "change_1d_pct": 0.59,
-      "change_5d_pct": 3.1
+      "price": 25187.15,
+      "change_1d_pct": 0.63,
+      "change_5d_pct": 3.14
     },
     "^VIX": {
       "label": "VIX",
-      "price": 15.09,
-      "change_1d_pct": -3.76,
-      "change_5d_pct": -25.96
+      "price": 14.82,
+      "change_1d_pct": -5.48,
+      "change_5d_pct": -27.28
     },
     "HYG": {
       "label": "ETF high-yield",
@@ -257,33 +245,33 @@
     },
     "LQD": {
       "label": "ETF corporate IG",
-      "price": 103.06,
-      "change_1d_pct": 0.03,
-      "change_5d_pct": 0.07
+      "price": 103.04,
+      "change_1d_pct": 0.01,
+      "change_5d_pct": 0.05
     },
     "TLT": {
       "label": "ETF długich obligacji",
-      "price": 79.71,
-      "change_1d_pct": -0.23,
-      "change_5d_pct": -0.68
+      "price": 79.67,
+      "change_1d_pct": -0.28,
+      "change_5d_pct": -0.73
     },
     "GLD": {
       "label": "Złoto",
-      "price": 332.4,
-      "change_1d_pct": 0.33,
-      "change_5d_pct": -2.0
+      "price": 332.44,
+      "change_1d_pct": 0.34,
+      "change_5d_pct": -1.99
     },
     "UUP": {
       "label": "Dolar ETF",
-      "price": 29.67,
-      "change_1d_pct": -0.26,
-      "change_5d_pct": -2.2
+      "price": 29.68,
+      "change_1d_pct": -0.24,
+      "change_5d_pct": -2.18
     },
     "XLF": {
       "label": "Sektor finansowy",
-      "price": 56.03,
-      "change_1d_pct": 0.92,
-      "change_5d_pct": 3.68
+      "price": 56.1,
+      "change_1d_pct": 1.04,
+      "change_5d_pct": 3.81
     }
   },
   "news": {
