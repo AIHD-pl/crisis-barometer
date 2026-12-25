@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T22:30:47.956937Z",
+  "timestamp": "2026-12-25T02:50:05.550391Z",
   "barometer": {
     "score": 16.2,
     "level": "spokojnie",
@@ -93,9 +93,21 @@
     "T10Y3M": {
       "id": "T10Y3M",
       "label": "Krzywa 10y-3m",
-      "value": null,
-      "date": null,
-      "change_pct": null
+      "value": 0.58,
+      "date": "2026-12-24",
+      "change_pct": 1.75,
+      "history": [
+        0.51,
+        0.47,
+        0.45,
+        0.51,
+        0.59,
+        0.56,
+        0.57,
+        0.57,
+        0.57,
+        0.58
+      ]
     },
     "BAMLH0A0HYM2": {
       "id": "BAMLH0A0HYM2",
