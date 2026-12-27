@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-27T10:47:15.841743Z",
+  "timestamp": "2026-12-27T17:09:51.179384Z",
   "barometer": {
-    "score": 16.2,
+    "score": 17.4,
     "level": "spokojnie",
     "level_label": "🟢 Spokojnie",
     "description": "Warunki finansowe wyglądają stabilnie. Brak silnych sygnałów ostrzegawczych.",
@@ -33,7 +33,7 @@
       },
       {
         "name": "Newsy / nagłówki",
-        "score": 0,
+        "score": 15.0,
         "weight": 0.08
       },
       {
@@ -47,7 +47,8 @@
       "Krzywa +0.19 – płaska",
       "HY spread 3.55% – lekko podwyższony",
       "NFCI -0.44 – luźne warunki",
-      "Brak alarmujących nagłówków",
+      "Trafienia w newsach o stresie: 1",
+      "News: Don&#x2019;t worry too much about a broad stock-market crash. But these two hot ",
       "Brak stresujących 8-K w próbce"
     ]
   },
@@ -287,9 +288,15 @@
     }
   },
   "news": {
-    "hits": [],
+    "hits": [
+      {
+        "title": "Don&#x2019;t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+        "keyword": "market crash",
+        "source": "https://feeds.marketwatch.com/marketwatch/topstories/"
+      }
+    ],
     "scanned_titles": 25,
-    "hit_count": 0
+    "hit_count": 1
   },
   "sec": {
     "hits": [],
