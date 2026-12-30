@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T04:54:37.344947Z",
+  "timestamp": "2026-12-30T12:23:46.504742Z",
   "barometer": {
     "score": 16.2,
     "level": "spokojnie",
@@ -233,7 +233,7 @@
     },
     "^DJI": {
       "label": "Dow Jones",
-      "price": 50455.9,
+      "price": 50455.94,
       "change_1d_pct": -0.05,
       "change_5d_pct": 1.32
     },
@@ -245,9 +245,9 @@
     },
     "^VIX": {
       "label": "VIX",
-      "price": 15.55,
-      "change_1d_pct": 0.78,
-      "change_5d_pct": -8.53
+      "price": 15.57,
+      "change_1d_pct": 0.13,
+      "change_5d_pct": -10.26
     },
     "HYG": {
       "label": "ETF high-yield",
