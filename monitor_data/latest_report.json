@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T23:59:24.192097Z",
+  "timestamp": "2026-12-30T04:54:37.344947Z",
   "barometer": {
     "score": 16.2,
     "level": "spokojnie",
@@ -233,7 +233,7 @@
     },
     "^DJI": {
       "label": "Dow Jones",
-      "price": 50455.94,
+      "price": 50455.9,
       "change_1d_pct": -0.05,
       "change_5d_pct": 1.32
     },
