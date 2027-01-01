@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T21:37:55.752523Z",
+  "timestamp": "2027-01-01T02:17:23.655190Z",
   "barometer": {
     "score": 16.2,
     "level": "spokojnie",
@@ -75,10 +75,9 @@
       "id": "T10Y2Y",
       "label": "Krzywa 10y-2y (odwrócenie = ostrzeżenie)",
       "value": 0.23,
-      "date": "2026-12-30",
-      "change_pct": 4.55,
+      "date": "2026-12-31",
+      "change_pct": 0.0,
       "history": [
-        0.19,
         0.18,
         0.17,
         0.16,
@@ -87,17 +86,17 @@
         0.19,
         0.19,
         0.22,
+        0.23,
         0.23
       ]
     },
     "T10Y3M": {
       "id": "T10Y3M",
       "label": "Krzywa 10y-3m",
-      "value": 0.6,
-      "date": "2026-12-30",
-      "change_pct": 0.0,
+      "value": 0.75,
+      "date": "2026-12-31",
+      "change_pct": 25.0,
       "history": [
-        0.51,
         0.59,
         0.56,
         0.57,
@@ -106,7 +105,8 @@
         0.58,
         0.54,
         0.6,
-        0.6
+        0.6,
+        0.75
       ]
     },
     "BAMLH0A0HYM2": {
@@ -251,39 +251,39 @@
     },
     "HYG": {
       "label": "ETF high-yield",
-      "price": 75.58,
-      "change_1d_pct": -0.66,
-      "change_5d_pct": -0.81
+      "price": NaN,
+      "change_1d_pct": NaN,
+      "change_5d_pct": NaN
     },
     "LQD": {
       "label": "ETF corporate IG",
-      "price": 101.57,
-      "change_1d_pct": -1.07,
-      "change_5d_pct": -1.42
+      "price": NaN,
+      "change_1d_pct": NaN,
+      "change_5d_pct": NaN
     },
     "TLT": {
       "label": "ETF długich obligacji",
-      "price": 77.79,
-      "change_1d_pct": -1.74,
-      "change_5d_pct": -2.63
+      "price": NaN,
+      "change_1d_pct": NaN,
+      "change_5d_pct": NaN
     },
     "GLD": {
       "label": "Złoto",
-      "price": 326.88,
-      "change_1d_pct": 1.44,
-      "change_5d_pct": -1.34
+      "price": NaN,
+      "change_1d_pct": NaN,
+      "change_5d_pct": NaN
     },
     "UUP": {
       "label": "Dolar ETF",
-      "price": 30.12,
-      "change_1d_pct": 0.53,
-      "change_5d_pct": 1.24
+      "price": NaN,
+      "change_1d_pct": NaN,
+      "change_5d_pct": NaN
     },
     "XLF": {
       "label": "Sektor finansowy",
-      "price": 54.9,
-      "change_1d_pct": -0.96,
-      "change_5d_pct": -1.12
+      "price": NaN,
+      "change_1d_pct": NaN,
+      "change_5d_pct": NaN
     }
   },
   "news": {
